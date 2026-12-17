@@ -1,0 +1,8 @@
+target/
+dist-release/
+ts/dist/
+ts/node_modules/
+worker/node_modules/
+worker/.wrangler-live-hls-*.json
+.DS_Store
+*.log

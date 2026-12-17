@@ -1,0 +1,28 @@
+{
+  "name": "iris-live-hls-worker",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Optimized Cloudflare Worker HLS media gateway (video.iris.to/live/* and games.iris.to/live/*).",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "bench": "node ./bench.mjs",
+    "deploy": "node ./deploy-live-hls-worker.mjs",
+    "deploy:dry-run": "node ./deploy-live-hls-worker.mjs --dry-run"
+  },
+  "dependencies": {
+    "@hashtree/core": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-core-0.4.8.tgz",
+    "@hashtree/nostr": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-nostr-0.2.19.tgz",
+    "nostr-tools": "2.23.3"
+  },
+  "devDependencies": {
+    "@iris/release-tools": "https://github.com/mmalmi/iris-kit/releases/download/runtime-v0.2.29/iris-release-tools-0.2.1.tgz"
+  },
+  "pnpm": {
+    "overrides": {
+      "@hashtree/core": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-core-0.4.8.tgz",
+      "@hashtree/nostr": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-nostr-0.2.19.tgz"
+    }
+  }
+}

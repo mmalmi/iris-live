@@ -1,0 +1,79 @@
+{
+  "name": "@iris/live",
+  "version": "0.2.0",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "repository": "https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/iris-live",
+  "homepage": "https://video.iris.to/",
+  "description": "Shared Hashtree live video recording, indexing, fMP4 HLS packaging, Blossom upload, MSE playback, gateway validation, and NIP-53 helpers.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./ebml": {
+      "types": "./dist/ebml.d.ts",
+      "default": "./dist/ebml.js"
+    },
+    "./webmDuration": {
+      "types": "./dist/webmDuration.d.ts",
+      "default": "./dist/webmDuration.js"
+    },
+    "./fmp4Hls": {
+      "types": "./dist/fmp4Hls.d.ts",
+      "default": "./dist/fmp4Hls.js"
+    },
+    "./videoIndex": {
+      "types": "./dist/liveVideoIndex.d.ts",
+      "default": "./dist/liveVideoIndex.js"
+    },
+    "./recordingFile": {
+      "types": "./dist/liveRecordingFile.d.ts",
+      "default": "./dist/liveRecordingFile.js"
+    },
+    "./recorder": {
+      "types": "./dist/liveRecorder.d.ts",
+      "default": "./dist/liveRecorder.js"
+    },
+    "./storage": {
+      "types": "./dist/liveStorage.d.ts",
+      "default": "./dist/liveStorage.js"
+    },
+    "./camera": {
+      "types": "./dist/liveCamera.d.ts",
+      "default": "./dist/liveCamera.js"
+    },
+    "./playback": {
+      "types": "./dist/liveVideoPlayback.d.ts",
+      "default": "./dist/liveVideoPlayback.js"
+    },
+    "./gatewayConfig": {
+      "types": "./dist/liveGatewayConfig.d.ts",
+      "default": "./dist/liveGatewayConfig.js"
+    },
+    "./activity": {
+      "types": "./dist/liveActivity.d.ts",
+      "default": "./dist/liveActivity.js"
+    },
+    "./broadcast": {
+      "types": "./dist/liveBroadcast.d.ts",
+      "default": "./dist/liveBroadcast.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "pnpm build && node --test test.mjs",
+    "bench": "pnpm build && node ../bench/ts-bench.mjs"
+  },
+  "peerDependencies": {
+    "@hashtree/core": ">=0.1.8 <0.5.0"
+  },
+  "devDependencies": {
+    "@hashtree/core": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-core-0.4.8.tgz",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "webm": {
+    "inputHex": "1a45dfa3874282847765626d1853806701ffffffffffffff1549a966872ad7b1830f42401654ae6b88ae86d781018381011f43b67501ffffffffffffffe78100a38681000080aabba3868100210011221f43b67501ffffffffffffffe78204b0a38681000080aabba3868100210011221f43b67501ffffffffffffffe7820960a38681000080aabba3868100210011221f43b67501ffffffffffffffe7820e10a38681000080aabba3868100210011221f43b67501ffffffffffffffe78212c0a38681000080aabba3868100210011221f43b67501ffffffffffffffe7821770a38681000080aabba386810021001122",
+    "reservedHex": "1a45dfa3874282847765626d1853806701ffffffffffffff1549a966922ad7b1830f4240ec890000000000000000001654ae6b88ae86d781018381011f43b67501ffffffffffffffe78100a38681000080aabba3868100210011221f43b67501ffffffffffffffe78204b0a38681000080aabba3868100210011221f43b67501ffffffffffffffe7820960a38681000080aabba3868100210011221f43b67501ffffffffffffffe7820e10a38681000080aabba3868100210011221f43b67501ffffffffffffffe78212c0a38681000080aabba3868100210011221f43b67501ffffffffffffffe7821770a38681000080aabba386810021001122",
+    "durationSlot": {
+      "offset": 36,
+      "timestampScale": 1000000,
+      "floatBytes": 8
+    },
+    "patchDurationMs": 12345.5,
+    "patchHex": "44898840c81cc000000000",
+    "dvr": {
+      "initBytes": 60,
+      "edgeMs": 6033,
+      "points": [
+        [
+          0,
+          60
+        ],
+        [
+          1200,
+          91
+        ],
+        [
+          2400,
+          123
+        ],
+        [
+          3600,
+          155
+        ],
+        [
+          4800,
+          187
+        ],
+        [
+          6000,
+          219
+        ]
+      ]
+    },
+    "joinPoint": {
+      "initBytes": 60,
+      "mediaOffset": 123
+    }
+  },
+  "fmp4": {
+    "fixtureFile": "live-activity.mp4",
+    "fixtureSize": 34576,
+    "fixtureSha256": "7f8339dc5098e5e0ccb26ab9aeb5fb902e2eb9545298cda6429590ff8c5ec88d",
+    "livePlaylist1s": "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"1457@0\"\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:7749@1457\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8481@9206\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8479@17687\nmedia.mp4\n",
+    "archivePlaylist1s": "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"1457@0\"\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:7749@1457\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8481@9206\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8479@17687\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8410@26166\nmedia.mp4\n#EXT-X-ENDLIST\n",
+    "archivePlaylist6s": "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"1457@0\"\n#EXTINF:4.000000,\n#EXT-X-BYTERANGE:33119@1457\nmedia.mp4\n#EXT-X-ENDLIST\n",
+    "archiveHeaderOffset": 36,
+    "archiveHeaderHex": "0000006c6d76686400000000000000000000000000007d00000000000001000001000000000000000000000000010000000000000000000000000000000100000000000000000000000000004000000000000000000000000000000000000000000000000000000000000002000002217472616b0000005c746b6864000000030000000000000000000000010000000000000000000000000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000400000000080000000480000000000306564747300000028656c7374000000000000000200001900ffffffff000100000000000000000800000100000000018d6d646961000000206d646864000000000000000000000000000028000000a80055c400000000002d68646c72000000000000000076696465000000000000000000000000566964656f48616e646c657200000001386d696e6600000014766d68640000000100000000000000000000002464696e660000001c6472656600000000000000010000000c75726c2000000001000000f87374626c000000ac7374736400000000000000010000009c61766331000000000000000100000000000000000000000000000000008000480048000000480000000000000001144c61766336332e312e313032206c69627832363400000000000000000000000018ffff00000036617663430164000affe100196764000aacd9420bf97011000003000100000300140f12259601000668ebe1d2c8b0fdf8f800000000107061737000000001000000010000001073747473000000000000000000000010737473630000000000000000000000147374737a000000000000000000000000000000107374636f0000000000000000000001ef7472616b0000005c746b6864000000030000000000000000000000020000000000000000000000000000000000000001010000000001000000000000000000000000000000010000000000000000000000000000400000000000000000000000000000306564747300000028656c7374000000000000000200001500ffffffff000100000000000000000000000100000000015b6d646961000000206d64686400000000000000000000000000007d000001f80055c400000000002d68646c720000000000000000736f756e000000000000000000000000536f756e6448616e646c657200000001066d696e6600000010736d686400000000000000000000002464696e660000001c6472656600000000000000010000000c75726c2000000001000000ca7374626c0000007e7374736400000000000000010000006e6d7034610000000000000001000000000000000000010010000000007d00000000000036657364730000000003808080250002000480808017401500000000005dc000005dc00580808005128856e50006808080010200000014627472740000000000005dc000005dc00000001073747473000000000000000000000010737473630000000000000000000000147374737a000000000000000000000000000000107374636f0000000000000000000000486d766578000000207472657800000000000000010000000100000000000000000000000000000020747265780000000000000002000000010000000000000000000000000000006175647461000000596d657461000000000000002168646c7200000000000000006d6469726170706c0000000000000000000000002c696c737400000024a9746f6f0000001c6461746100000001000000004c61766636332e312e313032",
+    "archiveHeaderSha256": "94bfc010e8163398969bfd11a84da077b72b3cab337a549d9da1992d823004f1",
+    "dvr": {
+      "initBytes": 1457,
+      "edgeMs": 4200,
+      "points": [
+        [
+          200,
+          1457
+        ],
+        [
+          1200,
+          9206
+        ],
+        [
+          2200,
+          17687
+        ],
+        [
+          3200,
+          26166
+        ]
+      ]
+    },
+    "joinPoint": {
+      "initBytes": 1457,
+      "mediaOffset": 9206
+    },
+    "seeks": [
+      {
+        "sec": 0,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 1457
+        }
+      },
+      {
+        "sec": 0.5,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 1457
+        }
+      },
+      {
+        "sec": 1.5,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 9206
+        }
+      },
+      {
+        "sec": 2.5,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 17687
+        }
+      },
+      {
+        "sec": 3.5,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 26166
+        }
+      },
+      {
+        "sec": 99,
+        "join": {
+          "initBytes": 1457,
+          "mediaOffset": 26166
+        }
+      }
+    ]
+  },
+  "gateway": {
+    "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "id": "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+    "videoUrls": {
+      "streaming": "https://video.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/index.m3u8",
+      "recording": "https://video.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/recording.m3u8",
+      "media": "https://video.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/media.mp4"
+    },
+    "gamesUrls": {
+      "streaming": "https://games.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/index.m3u8",
+      "recording": "https://games.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/recording.m3u8",
+      "media": "https://games.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/media.mp4"
+    },
+    "validPlaylists": [
+      "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"1457@0\"\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:7749@1457\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8481@9206\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8479@17687\nmedia.mp4\n",
+      "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"1457@0\"\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:7749@1457\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8481@9206\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8479@17687\nmedia.mp4\n#EXTINF:1.000000,\n#EXT-X-BYTERANGE:8410@26166\nmedia.mp4\n#EXT-X-ENDLIST\n"
+    ],
+    "invalidPlaylists": [
+      "",
+      "#EXTM3U\n#EXT-X-VERSION:7\n",
+      "#EXTM3U\n#EXT-X-MAP:URI=\"https://evil.test/x.mp4\",BYTERANGE=\"100@0\"\nmedia.mp4\n",
+      "#EXTM3U\n#EXT-X-MAP:URI=\"media.mp4\",BYTERANGE=\"100@1\"\n#EXTINF:1.0,\n#EXT-X-BYTERANGE:10@100\nmedia.mp4\n",
+      "#EXTM3U\n#EXTINF:1.0,\n#EXT-X-BYTERANGE:10@100\nother.mp4\n",
+      "#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI=\"https://evil.test/k\"\nmedia.mp4\n"
+    ],
+    "byteRanges": [
+      {
+        "header": "bytes=0-127",
+        "size": 1000,
+        "parsed": {
+          "start": 0,
+          "end": 128
+        },
+        "resolved": [
+          0,
+          128
+        ]
+      },
+      {
+        "header": "bytes=500-",
+        "size": 1000,
+        "parsed": {
+          "start": 500,
+          "end": null
+        },
+        "resolved": [
+          500,
+          1000
+        ]
+      },
+      {
+        "header": "bytes=-200",
+        "size": 1000,
+        "parsed": {
+          "start": null,
+          "end": 201
+        },
+        "resolved": [
+          800,
+          1000
+        ]
+      },
+      {
+        "header": "bytes=900-1500",
+        "size": 1000,
+        "parsed": {
+          "start": 900,
+          "end": 1501
+        },
+        "resolved": [
+          900,
+          1000
+        ]
+      },
+      {
+        "header": "bytes=1000-1100",
+        "size": 1000,
+        "parsed": {
+          "start": 1000,
+          "end": 1101
+        },
+        "resolved": null
+      },
+      {
+        "header": "bytes=200-100",
+        "size": 1000,
+        "parsed": {
+          "start": 200,
+          "end": 101
+        },
+        "resolved": null
+      },
+      {
+        "header": "bytes=-",
+        "size": 1000,
+        "parsed": null,
+        "resolved": null
+      },
+      {
+        "header": "items=0-5",
+        "size": 1000,
+        "parsed": null,
+        "resolved": null
+      }
+    ]
+  },
+  "activity": {
+    "relayHintsInput": [
+      "ws://127.0.0.1:7777",
+      "wss://localhost:8443",
+      "wss://192.168.1.5/",
+      "wss://172.16.0.1/",
+      "wss://user:pass@relay.damus.io",
+      "wss://relay.damus.io#frag",
+      "wss://relay.damus.io",
+      "wss://temp.iris.to/",
+      "wss://relay.primal.net:443",
+      "wss://relay.snort.social"
+    ],
+    "relayHintsExpected": [
+      "wss://relay.damus.io/",
+      "wss://temp.iris.to/",
+      "wss://relay.primal.net/"
+    ],
+    "cases": [
+      {
+        "name": "live_games_stream",
+        "input": {
+          "id": "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "title": "Speedrun · Iris Games",
+          "summary": "Watch live: https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "watchUrl": "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "startedAtMs": 1750000000000,
+          "createdAtSec": 1750000005,
+          "relayHints": [
+            "wss://relay.damus.io/",
+            "wss://temp.iris.to/"
+          ],
+          "gatewayOrigin": "https://games.iris.to",
+          "hashtags": [
+            "gaming",
+            "iris-games"
+          ],
+          "client": "iris-games"
+        },
+        "expected": {
+          "kind": 30311,
+          "created_at": 1750000005,
+          "content": "",
+          "tags": [
+            [
+              "d",
+              "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "title",
+              "Speedrun · Iris Games"
+            ],
+            [
+              "p",
+              "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "",
+              "Host"
+            ],
+            [
+              "starts",
+              "1750000000"
+            ],
+            [
+              "status",
+              "live"
+            ],
+            [
+              "r",
+              "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "summary",
+              "Watch live: https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "relays",
+              "wss://relay.damus.io/",
+              "wss://temp.iris.to/"
+            ],
+            [
+              "streaming",
+              "https://games.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/index.m3u8"
+            ],
+            [
+              "t",
+              "gaming"
+            ],
+            [
+              "t",
+              "iris-games"
+            ],
+            [
+              "client",
+              "iris-games"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "ended_live_only",
+        "input": {
+          "id": "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "title": "Speedrun · Iris Games",
+          "watchUrl": "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "startedAtMs": 1750000000000,
+          "endedAtMs": 1750000060000,
+          "createdAtSec": 1750000061,
+          "gatewayOrigin": "https://games.iris.to",
+          "includeRecording": false
+        },
+        "expected": {
+          "kind": 30311,
+          "created_at": 1750000061,
+          "content": "",
+          "tags": [
+            [
+              "d",
+              "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "title",
+              "Speedrun · Iris Games"
+            ],
+            [
+              "p",
+              "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "",
+              "Host"
+            ],
+            [
+              "starts",
+              "1750000000"
+            ],
+            [
+              "status",
+              "ended"
+            ],
+            [
+              "r",
+              "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "ends",
+              "1750000060"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "ended_with_replay",
+        "input": {
+          "id": "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "title": "Speedrun · Iris Games",
+          "watchUrl": "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf",
+          "startedAtMs": 1750000000000,
+          "endedAtMs": 1750000060000,
+          "createdAtSec": 1750000061,
+          "gatewayOrigin": "https://games.iris.to",
+          "includeRecording": true,
+          "image": "https://cdn.iris.to/cover.png"
+        },
+        "expected": {
+          "kind": 30311,
+          "created_at": 1750000061,
+          "content": "",
+          "tags": [
+            [
+              "d",
+              "6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "title",
+              "Speedrun · Iris Games"
+            ],
+            [
+              "p",
+              "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "",
+              "Host"
+            ],
+            [
+              "starts",
+              "1750000000"
+            ],
+            [
+              "status",
+              "ended"
+            ],
+            [
+              "r",
+              "https://games.iris.to/#watch=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.6dfa2dee-1c45-44bc-9ae0-e4017c328cdf"
+            ],
+            [
+              "image",
+              "https://cdn.iris.to/cover.png"
+            ],
+            [
+              "ends",
+              "1750000060"
+            ],
+            [
+              "recording",
+              "https://games.iris.to/live/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/6dfa2dee-1c45-44bc-9ae0-e4017c328cdf/recording.m3u8"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
