@@ -59,6 +59,14 @@
     "./broadcast": {
       "types": "./dist/liveBroadcast.d.ts",
       "default": "./dist/liveBroadcast.js"
+    },
+    "./gateway": {
+      "types": "./dist/liveMediaGateway.d.ts",
+      "default": "./dist/liveMediaGateway.js"
+    },
+    "./budget": {
+      "types": "./dist/liveHlsBudget.d.ts",
+      "default": "./dist/liveHlsBudget.js"
     }
   },
   "files": [
@@ -70,10 +78,28 @@
     "bench": "pnpm build && node ../bench/ts-bench.mjs"
   },
   "peerDependencies": {
-    "@hashtree/core": ">=0.1.8 <0.5.0"
+    "@hashtree/core": ">=0.1.8 <0.5.0",
+    "@hashtree/nostr": ">=0.2.0 <0.4.0",
+    "nostr-tools": "^2.10.0"
+  },
+  "peerDependenciesMeta": {
+    "@hashtree/nostr": {
+      "optional": true
+    },
+    "nostr-tools": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@hashtree/core": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-core-0.4.8.tgz",
+    "@hashtree/nostr": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-nostr-0.2.19.tgz",
+    "nostr-tools": "2.23.3",
     "typescript": "5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@hashtree/core": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-core-0.4.8.tgz",
+      "@hashtree/nostr": "https://github.com/mmalmi/hashtree/releases/download/hashtree-ts-runtime-v0.5.81/hashtree-nostr-0.2.19.tgz"
+    }
   }
 }
